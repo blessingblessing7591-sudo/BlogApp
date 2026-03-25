@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BlogApp • Login</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <div id="topbar"></div>
+    <main class="container">
+      <div class="hero">
+        <div>
+          <h1>Login</h1>
+          <p>Use your email + password to access the dashboard.</p>
+        </div>
+      </div>
+
+      <div id="notice" class="notice" hidden></div>
+
+      <form class="card form" id="authForm" data-mode="login">
+        <label>
+          Email
+          <input name="email" type="email" autocomplete="email" required />
+        </label>
+        <label>
+          Password
+          <input name="password" type="password" autocomplete="current-password" required minlength="6" />
+        </label>
+        <div class="row">
+          <button class="btn primary" type="submit">Login</button>
+          <a href="/register.html">Need an account?</a>
+        </div>
+        <div class="notice" style="margin:0">
+          Admin? Use <a href="/admin-login.html">Admin Login</a>.
+        </div>
+      </form>
+    </main>
+
+    <script type="module" src="/assets/pages/auth.js"></script>
+  </body>
+</html>
+
